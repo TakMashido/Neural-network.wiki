@@ -10,4 +10,4 @@ I you want more specyfic tutorial raport this in issues.
 
 Sorry for my English.
 
-Work in progres!!
+Wiki writen in 8.9.2017 code can change during time. Report if something is wrong.
