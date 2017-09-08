@@ -1,6 +1,6 @@
 # Welcome to the Neural-network wiki!
 
-I try to help you learn how to use this liblaries.
+I tried to make them as simple as possible.
 
 1. [Overview](https://github.com/TakMashido/Neural-network/wiki/Overview)
 2. [Symulation](https://github.com/TakMashido/Neural-network/wiki/Symulation)
