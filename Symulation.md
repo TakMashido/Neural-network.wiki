@@ -1,4 +1,4 @@
-# Symulating:
+# Symulation:
 
 The class representation of network is Network:).
 
