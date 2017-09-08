@@ -51,8 +51,8 @@ To teach our LNetwork we need a teacher (Teacher class), and learning sequence(A
 
 First we'll create teacher.
 We have Teacher(float N,float M,long cyclesNumber) constructor;
-N is param determining speed of learn,
-M is momentum
+N is param determining speed of learn, should be less then 1
+M is momentum, should be less then 1
 cyclesNumber is simply how much cycles numer teacher make
 
 When we have teacher we must have data we want to teach our student-network.
@@ -68,3 +68,5 @@ network.setLS(LearningSequence ourLS);
 teacher.setNetwork(network);
 
 after all we only need to invoke teach(); on our teacher and wait until it finished
+
+If your resouls are NaN in network output decrease N and/or M.
