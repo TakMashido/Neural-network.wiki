@@ -4,7 +4,7 @@ I try to help you learn how to use this liblaries.
 
 1. [Overview](https://github.com/TakMashido/Neural-network/wiki/Overview)
 2. [Symulation](https://github.com/TakMashido/Neural-network/wiki/Symulation)
-3. [Lerning](https://github.com/TakMashido/Neural-network/wiki/Learning)
+3. [Learning](https://github.com/TakMashido/Neural-network/wiki/Learning)
 
 To use openCL invoke initializeOpenCL() on Network or LNetwork object.
 You can also call clearCPUData() to clear data's useless during simulation on GPU.
