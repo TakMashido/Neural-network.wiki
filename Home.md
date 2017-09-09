@@ -14,3 +14,5 @@ I you want more specyfic tutorial raport this in issues.
 Sorry for my English.
 
 Wiki writen in 8.9.2017 code can change during time. Report if something is wrong.
+
+If someone want to help me improving this liblaries or make version in another language also report an issue.
